@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><OutputType>WinExe</OutputType><TargetFramework>net6.0-windows</TargetFramework><UseWindowsForms>true</UseWindowsForms><RootNamespace>pruetar22</RootNamespace><StartupObject>pruetar22.Module1</StartupObject></PropertyGroup></Project>
